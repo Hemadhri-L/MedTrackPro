@@ -1,0 +1,3 @@
+ID,Patient Name,Heart Rate,Temperature (°C),SpO2 (%),Status,
+1,xxx,90,45.0,89,CRITICAL,
+2,hhhh,90,45.0,80,CRITICAL,
